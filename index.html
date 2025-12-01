@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy Birthday Komal 🎂❤️</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Great+Vibes&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="global-hearts"></div>
+
+<!-- 🌸 LOADING SCREEN -->
+<div id="loadingScreen">
+  <div class="load-inner">
+    <div class="load-logo">M ♡ K</div>
+    <div class="load-text">Mayank’s love is loading…</div>
+    <div class="load-hearts"></div>
+  </div>
+</div>
+
+<!-- 🎵 BACKGROUND MUSIC -->
+<audio id="bgMusic" src="assets/song.mp3" preload="auto" loop></audio>
+
+<!-- 🌟 HERO SECTION -->
+<section id="hero" class="section">
+  <div class="hero-box">
+    <div class="hero-left">
+      <h1 class="hero-title">Happy Birthday Komal ❤️</h1>
+      <p class="hero-para">
+        This little website is my way of celebrating <b>you</b> —
+        the girl who made my ordinary life feel magical.
+      </p>
+
+      <button id="startMagic" class="btn-primary">
+        ✨ Start the Magic
+      </button>
+
+      <button id="playMusic" class="btn-secondary">
+        🎵 Play Our Song
+      </button>
+    </div>
+
+    <div class="hero-right">
+      <div class="hero-heart"></div>
+      <div class="hero-tag">Komal & Mayank</div>
+      <p class="hero-date">Together since 18 January 2023</p>
+    </div>
+  </div>
+</section>
+
+<!-- 🎂 CAKE SECTION -->
+<section id="cake" class="section">
+  <div class="card">
+    <h2 class="title">Your 24th Birthday Cake 🎂</h2>
+    <p class="subtitle">
+      Blow the candles, my love — and make a wish I'll help you fulfil.
+    </p>
+
+    <div class="cake-area">
+      <div class="cake-wrapper">
+        <!-- soft floating hearts behind cake -->
+        <div class="cake-hearts-bg">
+          <span>💗</span>
+          <span>💖</span>
+          <span>❤️</span>
+          <span>💕</span>
+          <span>💓</span>
+        </div>
+
+        <!-- cake plate -->
+        <div class="cake-plate"></div>
+
+        <!-- cake body (two pastel layers) -->
+        <div class="cake-body">
+          <div class="cake-layer cake-bottom"></div>
+          <div class="cake-layer cake-top"></div>
+        </div>
+
+        <!-- candle -->
+        <div class="candle">
+          <div class="candle-flame"></div>
+          <span class="candle-age">24</span>
+        </div>
+
+        <!-- cute decorations around cake -->
+        <div class="decor decor1">🎁</div>
+        <div class="decor decor2">🧸</div>
+        <div class="decor decor3">🍬</div>
+      </div>
+
+      <p class="cake-caption">
+        I wish I could give this cake to you in person…
+        soon I will. ❤️
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- 💌 LOVE LETTER -->
+<section id="letter" class="section">
+  <div class="card">
+    <h2 class="title">A Letter For My Komal 💌</h2>
+    <p class="subtitle">From my heart to yours.</p>
+
+    <div class="letter-box">
+      <div class="letter-text" id="letterText">
+Dear Komal,
+
+Every day with you feels like a soft miracle.
+Your voice, your smile, your care — everything about you feels like home.
+
+Distance may keep us apart,
+but your love stays wrapped around my heart always.
+
+You’re my comfort,
+my favourite feeling,
+my sweet safe place.
+
+I want every tomorrow with you.
+
+Forever yours,
+Mayank ❤️
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 📸 MOMENTS -->
+<section id="moments" class="section">
+  <div class="card">
+    <h2 class="title">Our Moments 📸</h2>
+    <p class="subtitle">Little memories that feel like gold.</p>
+
+    <div class="moments-grid">
+
+      <div class="moment">
+        <img src="assets/us-1.jpg">
+        <p class="moment-caption">When I first saw you… my heart paused.</p>
+      </div>
+
+      <div class="moment">
+        <img src="assets/us-2.jpg">
+        <p class="moment-caption">Your smile is my peace.</p>
+      </div>
+
+      <div class="moment">
+        <img src="assets/us-3.jpg">
+        <p class="moment-caption">You make simple moments magical.</p>
+      </div>
+
+      <div class="moment">
+        <img src="assets/us-4.jpg">
+        <p class="moment-caption">A future full of us ❤️</p>
+      </div>
+
+      <div class="moment">
+        <img src="assets/us-5.jpg">
+        <p class="moment-caption">Your happiness warms my heart.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- 🧩 PUZZLE ROTATE GAME -->
+<section id="puzzle" class="section">
+  <div class="card">
+    <h2 class="title">Our Photo Puzzle 🧩</h2>
+    <p class="subtitle">Rotate the tiles to complete our picture.</p>
+
+    <div id="rotatePuzzle" class="puzzle-grid"></div>
+
+    <div id="puzzleCompleteMsg" class="puzzle-msg"></div>
+  </div>
+</section>
+
+<!-- 💞 FUN WITH YOU — 3 GAMES -->
+<section id="fun" class="section">
+  <div class="card">
+    <h2 class="title">Fun With You 💞</h2>
+    <p class="subtitle">Three little games made only for you.</p>
+
+    <!-- GAME TABS -->
+    <div class="tab-row">
+      <button class="tab-btn" onclick="switchTab('gameA')">💗 Catch Hearts</button>
+      <button class="tab-btn" onclick="switchTab('gameB')">💌 Hidden Boxes</button>
+      <button class="tab-btn" onclick="switchTab('gameC')">❤️‍🔥 Love Maze</button>
+    </div>
+
+    <!-- GAME A — Catch Hearts -->
+    <div id="gameA" class="game-tab">
+      <h3 class="game-title">Catch My Heart ❤️</h3>
+      <p class="subtitle">Catch 7 falling hearts!</p>
+
+      <div id="heartGameArea" class="heart-area"></div>
+
+      <div class="score-box">
+        Score: <span id="heartScore">0</span>/7
+      </div>
+      <div id="heartGameMsg" class="game-msg"></div>
+    </div>
+
+    <!-- GAME B — Hidden Boxes -->
+    <div id="gameB" class="game-tab">
+      <h3 class="game-title">Find My Hidden Feelings 💌</h3>
+
+      <div id="hiddenGrid" class="hidden-grid"></div>
+
+      <div id="hiddenMessage" class="hidden-msg"></div>
+    </div>
+
+    <!-- GAME C — Love Maze -->
+    <div id="gameC" class="game-tab">
+      <h3 class="game-title">Find Your Way To Me ❤️‍🔥</h3>
+
+      <canvas id="mazeCanvas" width="300" height="300" class="maze-canvas"></canvas>
+
+      <div class="maze-controls">
+        <button class="maze-btn" onclick="mazeMove('up')">↑</button>
+      </div>
+      <div class="maze-controls">
+        <button class="maze-btn" onclick="mazeMove('left')">←</button>
+        <button class="maze-btn" onclick="mazeMove('down')">↓</button>
+        <button class="maze-btn" onclick="mazeMove('right')">→</button>
+      </div>
+
+      <div id="mazeMsg" class="maze-msg"></div>
+    </div>
+
+  </div>
+</section>
+
+<!-- 🎁 DIGITAL GIFT -->
+<section id="gift" class="section">
+  <div class="card">
+    <h2 class="title">Your Digital Gift 🎁</h2>
+    <p class="subtitle">Click the box to open it.</p>
+
+    <div class="gift-center">
+      <div id="giftBox" class="gift-box">
+        <div class="gift-shape">
+          <div class="gift-lid"></div>
+          <div class="gift-box-body"></div>
+          <div class="gift-ribbon-vert"></div>
+          <div class="gift-ribbon-horiz"></div>
+          <div class="gift-ring">💍</div>
+        </div>
+      </div>
+
+      <div id="giftText" class="gift-text">
+        My Komal, your happiness is my favourite thing to protect.
+        I love you endlessly. 💗
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 💗 100 REASONS -->
+<section id="reasons" class="section">
+  <div class="card">
+    <h2 class="title">100 Reasons I Love You 💗</h2>
+    <p class="subtitle">Just a tiny reminder.</p>
+
+    <div id="reasonBox" class="reason-box">Loading…</div>
+
+    <div class="reason-btns">
+      <button id="prevReason" class="btn-secondary">← Previous</button>
+      <button id="nextReason" class="btn-primary">Next →</button>
+    </div>
+  </div>
+</section>
+
+<!-- 🌙 OUR FUTURE -->
+<section id="future" class="section">
+  <div class="card">
+    <h2 class="title">Our Future Together 🌙</h2>
+    <p class="subtitle">I see everything with you.</p>
+
+    <div class="future-grid">
+
+      <div class="future-item">
+        <div class="future-icon">🏡</div>
+        <div class="future-text">Our home full of warmth & soft moments.</div>
+      </div>
+
+      <div class="future-item">
+        <div class="future-icon">✈️</div>
+        <div class="future-text"> EU trips, Mauritius sunsets, warm dates and endless midnight walks.</div>
+      </div>
+
+      <div class="future-item">
+        <div class="future-icon">🤝</div>
+        <div class="future-text">Growing together, always as a team.</div>
+      </div>
+
+      <div class="future-item">
+        <div class="future-icon">💍</div>
+        <div class="future-text">One day… same home, same life, same surname.</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ❤️ FINAL ENVELOPE FINALE -->
+<section id="finale" class="section">
+  <div class="final-card">
+
+    <div class="final-envelope" id="finalEnvelope">
+      <div class="envelope-shape">
+        <div class="env-back"></div>
+        <div class="env-front"></div>
+        <div class="env-flap"></div>
+      </div>
+    </div>
+
+    <button id="openEnvelope" class="btn-primary" style="margin-top:15px;">
+      💌 Open Final Surprise
+    </button>
+
+    <div id="finalHeart" class="final-heart">
+      ❤️
+    </div>
+
+    <p id="finalMsg" class="final-text">
+      My Komal, with every year that passes, 
+      my heart chooses you more deeply than before
+    </p>
+
+    <div id="finalExtra" class="final-extra">
+      <div class="final-ring">💍</div>
+      <p>Walk with me through every birthday, every tomorrow, every little forever.</p>
+    </div>
+
+    <button id="backToTop" class="btn-secondary" style="margin-top:15px;">
+      ⬆️ Lots of Love from Mayank
+    </button>
+
+  </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
